@@ -20,7 +20,7 @@ This looks like a great place to keep documentation...
 
 [11 Best Outdoor Drinking Spots-PDX](https://www.thrillist.com/drink/portland/pdx-outdoor-drinking-best-patios-in-portland)
 
-Boston's Best Outdoor Living http://www.bostonchefs.com/bostons-best-outdoor-dining-options/
+[Boston's Best Outdoor Living](http://www.bostonchefs.com/bostons-best-outdoor-dining-options/)
 
 
 
