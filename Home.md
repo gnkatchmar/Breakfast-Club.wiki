@@ -2,7 +2,7 @@ Welcome to the Breakfast-Club wiki!
 
 This looks like a great place to keep documentation...
 
-Links for food places etc.
+**Links for food places etc.**
 
 [New Dwntwn Seattle Restaurant -inside look](http://www.seattlemag.com/article/new-downtown-seattle-restaurant-aragona-charms-spanish-food-and-sophisticated-decor) 
 
@@ -10,4 +10,4 @@ Links for food places etc.
 
 [2015 Top 100 Best Brunch Restaurants in Am](http://www.opentable.com/m/best-brunch-restaurants-in-america/)
 
-[200-World's Best Restaurant & Bar Int. Des.](http://www.boredpanda.com/best-restaurant-bar-cafe-interior-design/)
+[20-World's Best Restaurant & Bar Int. Des.](http://www.boredpanda.com/best-restaurant-bar-cafe-interior-design/)
