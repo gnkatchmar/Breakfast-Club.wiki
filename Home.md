@@ -18,4 +18,8 @@ This looks like a great place to keep documentation...
 
 [Food Service Warehouse](http://www.foodservicewarehouse.com/blog/restaurant-exterior-design/) COMMENT - This website is under construction, but check out the overall background design.
 
+[11 Best Outdoor Drinking Spots-PDX](https://www.thrillist.com/drink/portland/pdx-outdoor-drinking-best-patios-in-portland)
+
+
+
 
