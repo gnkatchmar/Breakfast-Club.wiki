@@ -13,3 +13,5 @@ This looks like a great place to keep documentation...
 [20-World's Best Restaurant & Bar Int. Des.](http://www.boredpanda.com/best-restaurant-bar-cafe-interior-design/)
 
 [Modern Restaurant Int./Ext. Des. Ideas](https://founterior.com/modern-restaurant-interior-exterior-design-ideas/)
+
+[Ext. Des. -Restaurant Decorating Ideas](http://ekhayahome.com/exterior-design-of-restaurant-decorating-ideas/59716/)
