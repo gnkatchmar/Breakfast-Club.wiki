@@ -16,6 +16,6 @@ This looks like a great place to keep documentation...
 
 [Ext. Des. -Restaurant Decorating Ideas](http://ekhayahome.com/exterior-design-of-restaurant-decorating-ideas/59716/)
 
-[Food Service Warehouse](http://www.foodservicewarehouse.com/blog/restaurant-exterior-design/)
+[Food Service Warehouse](http://www.foodservicewarehouse.com/blog/restaurant-exterior-design/) COMMENT - This website is under construction, but check out the overall background design.
 
 
