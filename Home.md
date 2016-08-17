@@ -2,6 +2,6 @@ Welcome to the Breakfast-Club wiki!
 
 This looks like a great place to keep documentation...
 
-for food places etc.
+Links for food places etc.
 
 [New Dwntwn Seattle Restaurant -inside look](http://www.seattlemag.com/article/new-downtown-seattle-restaurant-aragona-charms-spanish-food-and-sophisticated-decor) 
