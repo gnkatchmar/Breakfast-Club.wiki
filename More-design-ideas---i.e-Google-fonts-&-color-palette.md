@@ -13,7 +13,8 @@ This page contains some Google fonts (you can access CSS code in the edit mode, 
 CSS Code <link href="https://fonts.googleapis.com/css?family=Exo" rel="stylesheet">
 
 
-[Font #3 ](https://fonts.google.com/specimen/Courgette?selection.family=Exo)
+[Font #3 - Courgette ]
+(https://fonts.google.com/specimen/Courgette?selection.family=Exo)
 
 
 
