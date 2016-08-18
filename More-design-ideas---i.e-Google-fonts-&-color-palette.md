@@ -1,12 +1,16 @@
-This page contains some Google fonts and color palettes
+This page contains some Google fonts (you can access CSS code in the edit mode, it will not display here.)
 
 
 
 
 [Font #1- Font Name: Open Sans]
 (https://fonts.google.com/specimen/Open+Sans?selection.family=Open+Sans)
-<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+  CSS Code<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
 
 
 [Font #2 - Exo]
 (https://fonts.google.com/specimen/Exo?selection.family=Laila)
+CSS Code <link href="https://fonts.googleapis.com/css?family=Exo" rel="stylesheet">
+
+
+Color Palettes- TBA
