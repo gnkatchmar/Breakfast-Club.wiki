@@ -25,6 +25,8 @@ This looks like a great place to keep documentation...
 -------------------
 https://designshack.net/articles/business-articles/food-based-web-design-tips-to-make-visitors-hungry/
 
+http://www.webdesign-inspiration.com/web-designs/industry/food-drinks
+
 
 
 
