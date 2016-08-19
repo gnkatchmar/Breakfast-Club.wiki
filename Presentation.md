@@ -3,7 +3,7 @@ https://github.com/codefellows/portland-201n3/tree/master/week_7-8/class-18-proj
 https://github.com/codefellows/portland-201n3/tree/master/week_7-8/class-19-project-week-day-6
 
 Intro (Greg):
-Why I made a brunch spreadsheet [show original spreadsheet], explain Eastside focus of the data, thought it would be a good app idea, how spreadsheet was enhanced: city quadrants (SE, NE, SW), urls-Cheryl, lat/long-Rosemary, later PlaceIDs-Jade, then used to build Brunch Array [show finished spreadsheet, scrolling through as needed to show the final column]
+Why I made a brunch spreadsheet [show original spreadsheet], explain Eastside focus of the data and how later had to add more SW restaurants (from 3 to 10), thought it would be a good app idea, how spreadsheet was enhanced: city quadrants (SE, NE, SW), urls-Cheryl, lat/long-Rosemary, later PlaceIDs-Jade, then used to build Brunch Array [show finished spreadsheet, scrolling through as needed to show the final column]
 
 Home Page:
 -Design Concept/CSS - Cheryl/Nathan [show wireframes?]
