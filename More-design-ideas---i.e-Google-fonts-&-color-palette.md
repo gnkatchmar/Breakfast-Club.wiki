@@ -22,3 +22,6 @@ Color Palettes-
 
 [Color #1 -Gold]  
 (http://www.quackit.com/html/codes/color/color-tester.cfm?colorName=Gold)
+
+[Color #2 Chart with Names,Hex, RGB]
+(http://ainsleywagoner.com/color-chart/)
