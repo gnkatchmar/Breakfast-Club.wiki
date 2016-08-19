@@ -18,6 +18,7 @@ CSS Code <link href="https://fonts.googleapis.com/css?family=Exo" rel="styleshee
 CSS Code 
 
 
-Color Palettes- TBA
+Color Palettes-
 
-[Gold](http://www.quackit.com/html/codes/color/color-tester.cfm?colorName=Gold)
+[Color #1 -Gold]  
+(http://www.quackit.com/html/codes/color/color-tester.cfm?colorName=Gold)
