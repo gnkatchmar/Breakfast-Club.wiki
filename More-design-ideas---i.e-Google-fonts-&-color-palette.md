@@ -25,3 +25,7 @@ Color Palettes-
 
 [Color #2 Chart with Names,Hex, RGB]
 (http://ainsleywagoner.com/color-chart/)
+
+
+[Color #3 - Color Picker]
+(http://www.colorpicker.com/color-chart/)
