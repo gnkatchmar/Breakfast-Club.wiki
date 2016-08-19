@@ -1,3 +1,17 @@
 https://github.com/codefellows/portland-201n3/tree/master/week_7-8/class-18-project-week-day-5
 
 https://github.com/codefellows/portland-201n3/tree/master/week_7-8/class-19-project-week-day-6
+
+Intro (Greg):
+Why I made a brunch spreadsheet [show original spreadsheet], thought it would be a good app idea, how spreadsheet was enhanced (urls-Cheryl, lat/long-Rosemary, later PlaceIDs-Jade), then used to build Brunch Array [show finished spreadsheet]
+
+Home Page:
+-Design Concept/CSS - Cheryl/Nathan [show wireframes?]
+
+-Functionality - Cheryl?/Jade
+
+Search Page:
+-Functionality - Jade/Rosemary
+
+Review Page (Greg):
+Came about as need for second input page to meet project requirements, internal discussion about whether this fit in with the app or was merely done to meet requirements ("matter of opinion"), spreadsheet also used to build dropdown [show dropdown spreadsheet], demonstrate Local Storage aspects which somewhat "mirrors" what a true app would do with a proper backend.
