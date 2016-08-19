@@ -19,3 +19,5 @@ CSS Code
 
 
 Color Palettes- TBA
+
+[Gold](http://www.quackit.com/html/codes/color/color-tester.cfm?colorName=Gold)
