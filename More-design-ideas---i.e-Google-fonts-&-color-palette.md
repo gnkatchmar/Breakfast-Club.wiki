@@ -15,7 +15,7 @@ CSS Code <link href="https://fonts.googleapis.com/css?family=Exo" rel="styleshee
 
 [Font #3 - Courgette ]
 (https://fonts.google.com/specimen/Courgette?selection.family=Exo)
-CSS Code <link href="https://fonts.googleapis.com/css?family=Courgette" rel="stylesheet
+CSS Code 
 
 
 Color Palettes- TBA
