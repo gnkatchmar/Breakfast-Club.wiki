@@ -1,4 +1,4 @@
-**Links for food places etc.**
+**Mood**
 
 [New Dwntwn Seattle Restaurant -inside look](http://www.seattlemag.com/article/new-downtown-seattle-restaurant-aragona-charms-spanish-food-and-sophisticated-decor) 
 
@@ -18,7 +18,38 @@
 
 [Boston's Best Outdoor Living](http://www.bostonchefs.com/bostons-best-outdoor-dining-options/)
 
--------------------
 https://designshack.net/articles/business-articles/food-based-web-design-tips-to-make-visitors-hungry/
 
 http://www.webdesign-inspiration.com/web-designs/industry/food-drinks
+
+-------------------
+
+**Fonts**
+
+[Font #1- Font Name: Open Sans]
+(https://fonts.google.com/specimen/Open+Sans?selection.family=Open+Sans)
+  CSS Code<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+
+
+[Font #2 - Exo]
+(https://fonts.google.com/specimen/Exo?selection.family=Laila)
+CSS Code <link href="https://fonts.googleapis.com/css?family=Exo" rel="stylesheet">
+
+
+[Font #3 - Courgette ]  
+(https://fonts.google.com/specimen/Courgette?selection.family=Exo)
+GROUP PICK - CSS Code <link href="https://fonts.googleapis.com/css?family=Courgette" rel="stylesheet">
+
+-------------------
+
+**Palettes**
+
+[Color #1 -Gold]  
+(http://www.quackit.com/html/codes/color/color-tester.cfm?colorName=Gold)
+
+[Color #2 Chart with Names,Hex, RGB]
+(http://ainsleywagoner.com/color-chart/)
+
+
+[Color #3 - Color Picker]
+(http://www.colorpicker.com/color-chart/)
