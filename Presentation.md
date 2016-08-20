@@ -15,3 +15,4 @@ Search Page:
 
 Review Page (Greg):
 Came about as need for second input page to meet project requirements, internal discussion about whether this fit in with the app or was merely done to meet requirements ("matter of opinion"), spreadsheet also used to build dropdown [show dropdown spreadsheet], demonstrate Local Storage aspects which somewhat "mirrors" what a true app would do with a proper backend.
+Optional Close: "by the way, if you're curious what I think about some of these restaurants, I have a web page for that" [http://www.gkatchmar.com/rest.html]
