@@ -5,10 +5,10 @@ https://github.com/codefellows/portland-201n3/tree/master/week_7-8/class-19-proj
 Intro (Greg):
 Why I made a brunch spreadsheet [show original spreadsheet], explain Eastside focus of the data and how later had to add more SW restaurants (from 3 to 10), thought it would be a good app idea, how spreadsheet was enhanced: city quadrants (SE, NE, SW), urls-Cheryl, lat/long-Rosemary, later PlaceIDs-Jade, then used to build Brunch Array [show finished spreadsheet, scrolling through as needed to show the final column]
 
-Home Page:
--Design Concept/CSS - Cheryl/Nathan [show wireframes?]
+Content/Functionality/Usabilit (Jade):
+Q: 'How Can we make this data compelling from a user perspective?'
 
--Functionality - Cheryl?/Jade
+-Design Concept/CSS - Cheryl/Nathan [show wireframes?]
 
 Search Page:
 -Functionality - Jade/Rosemary
